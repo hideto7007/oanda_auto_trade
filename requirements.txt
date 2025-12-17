@@ -1,0 +1,4 @@
+oandapyV20
+TA-Lib
+numpy
+python-dotenv>=1.0.1
